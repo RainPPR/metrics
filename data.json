@@ -7,7 +7,7 @@
       "bio": "Kyoko aka RainPPR | 2027 Gaokao\r\n\r\n文化课笔记：https://raineblog.dpdns.org/whk/",
       "followers": 29,
       "calendar": {
-        "totalContributions": 5724,
+        "totalContributions": 5722,
         "weeks": [
           {
             "contributionDays": [
@@ -2041,8 +2041,13 @@
             "contributionDays": [
               {
                 "date": "2026-11-29",
-                "contributionCount": 0,
-                "color": "#ebedf0"
+                "contributionCount": 1,
+                "color": "#9be9a8"
+              },
+              {
+                "date": "2026-11-30",
+                "contributionCount": 1,
+                "color": "#9be9a8"
               }
             ]
           }
@@ -4092,6 +4097,11 @@
                 "date": "2026-11-29",
                 "contributionCount": 0,
                 "color": "#ebedf0"
+              },
+              {
+                "date": "2026-11-30",
+                "contributionCount": 0,
+                "color": "#ebedf0"
               }
             ]
           }
@@ -4182,7 +4192,7 @@
       "url": "https://github.com/raineblog/whk",
       "homepageUrl": "https://raineblog.dpdns.org/whk/",
       "stargazerCount": 5,
-      "pushedAt": "2026-11-26T05:44:01Z",
+      "pushedAt": "2026-11-30T04:50:09Z",
       "createdAt": "2024-08-23T03:16:09Z",
       "isPrivate": false,
       "primaryLanguage": {
@@ -4432,7 +4442,7 @@
       "homepageUrl": null,
       "stargazerCount": 0,
       "forkCount": 0,
-      "pushedAt": "2026-11-28T21:38:06Z",
+      "pushedAt": "2026-11-29T11:37:55Z",
       "isPrivate": false,
       "primaryLanguage": {
         "name": "Python",
@@ -4459,7 +4469,7 @@
       "homepageUrl": "http://rainppr.dpdns.org/metrics/",
       "stargazerCount": 0,
       "forkCount": 0,
-      "pushedAt": "2026-11-28T05:24:41Z",
+      "pushedAt": "2026-11-29T04:27:50Z",
       "isPrivate": false,
       "primaryLanguage": {
         "name": "Python",
@@ -6270,39 +6280,12 @@
       "owner": "raineblog"
     },
     {
-      "name": "today-anki-words",
-      "description": "今天的 Anki 英语单词有哪些？",
-      "url": "https://github.com/rainewhk/today-anki-words",
-      "homepageUrl": null,
-      "stargazerCount": 0,
-      "pushedAt": "2026-11-28T06:03:11Z",
-      "createdAt": "2026-08-30T04:15:48Z",
-      "isPrivate": false,
-      "primaryLanguage": {
-        "name": "Python",
-        "color": "#3572A5"
-      },
-      "languages": {
-        "edges": [
-          {
-            "size": 918,
-            "node": {
-              "name": "Python",
-              "color": "#3572A5"
-            }
-          }
-        ],
-        "totalSize": 918
-      },
-      "owner": "rainewhk"
-    },
-    {
       "name": "Chemistry-Note-RAG",
       "description": "自动同步 Anyayay's Chemistry Note 并生成三级聚合的 Markdown 和图片资源，用于 RAG（Retrieval-Augmented Generation）应用。",
       "url": "https://github.com/rainewhk/Chemistry-Note-RAG",
       "homepageUrl": "https://github.com/AnyayayPlus/Chemistry-Note",
       "stargazerCount": 0,
-      "pushedAt": "2026-11-27T10:38:58Z",
+      "pushedAt": "2026-11-29T09:59:11Z",
       "createdAt": "2026-06-02T12:36:01Z",
       "isPrivate": false,
       "primaryLanguage": {
@@ -6320,6 +6303,33 @@
           }
         ],
         "totalSize": 9555
+      },
+      "owner": "rainewhk"
+    },
+    {
+      "name": "today-anki-words",
+      "description": "今天的 Anki 英语单词有哪些？",
+      "url": "https://github.com/rainewhk/today-anki-words",
+      "homepageUrl": null,
+      "stargazerCount": 0,
+      "pushedAt": "2026-11-29T05:20:39Z",
+      "createdAt": "2026-08-30T04:15:48Z",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": {
+        "edges": [
+          {
+            "size": 918,
+            "node": {
+              "name": "Python",
+              "color": "#3572A5"
+            }
+          }
+        ],
+        "totalSize": 918
       },
       "owner": "rainewhk"
     },
@@ -6481,7 +6491,7 @@
       "homepageUrl": "http://rainppr.dpdns.org/metrics/",
       "stargazerCount": 0,
       "forkCount": 0,
-      "pushedAt": "2026-11-28T05:24:41Z",
+      "pushedAt": "2026-11-29T04:27:50Z",
       "isPrivate": false,
       "primaryLanguage": {
         "name": "Python",
@@ -6909,7 +6919,7 @@
       "url": "https://github.com/raineblog/whk",
       "homepageUrl": "https://raineblog.dpdns.org/whk/",
       "stargazerCount": 5,
-      "pushedAt": "2026-11-26T05:44:01Z",
+      "pushedAt": "2026-11-30T04:50:09Z",
       "createdAt": "2024-08-23T03:16:09Z",
       "isPrivate": false,
       "primaryLanguage": {
@@ -7114,7 +7124,7 @@
       "url": "https://github.com/rainewhk/Chemistry-Note-RAG",
       "homepageUrl": "https://github.com/AnyayayPlus/Chemistry-Note",
       "stargazerCount": 0,
-      "pushedAt": "2026-11-27T10:38:58Z",
+      "pushedAt": "2026-11-29T09:59:11Z",
       "createdAt": "2026-06-02T12:36:01Z",
       "isPrivate": false,
       "primaryLanguage": {
@@ -7321,17 +7331,17 @@
   ],
   "totalStats": {
     "stars": 49,
-    "commits": 5646,
+    "commits": 5644,
     "prs": 139,
     "issues": 3,
     "repoCount": 70
   },
-  "updatedAt": "2026-11-29T04:27:34.255Z",
+  "updatedAt": "2026-11-30T04:57:52.086Z",
   "achievements": [
     {
       "id": "commit-machine",
       "title": "Production Cycle",
-      "description": "Logged 5646 technical commits. Demonstrates consistent development and maintenance cycles.",
+      "description": "Logged 5644 technical commits. Demonstrates consistent development and maintenance cycles.",
       "icon": "Cpu",
       "level": "Gold"
     },
@@ -7375,7 +7385,7 @@
     {
       "login": "RainPPR",
       "avatarUrl": "https://avatars.githubusercontent.com/u/41764766?v=4",
-      "commits": 1489,
+      "commits": 1491,
       "repos": [
         "free-models-list",
         "metrics",
@@ -7391,8 +7401,8 @@
         "mkdocs-docker",
         "mkdocs-katex-ssr",
         "mkdocs-fontkit",
-        "today-anki-words",
         "Chemistry-Note-RAG",
+        "today-anki-words",
         "anki-ewords",
         "china-english-words",
         "pep-chinese-textbook-diff"
@@ -7401,14 +7411,14 @@
     {
       "login": "github-actions[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "commits": 427,
+      "commits": 430,
       "repos": [
         "free-models-list",
         "v2rayse",
         "v2ray-remote-selector",
         "memory",
-        "today-anki-words",
-        "Chemistry-Note-RAG"
+        "Chemistry-Note-RAG",
+        "today-anki-words"
       ]
     },
     {
