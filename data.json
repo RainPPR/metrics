@@ -2068,6 +2068,11 @@
                 "date": "2026-12-04",
                 "contributionCount": 2,
                 "color": "#9be9a8"
+              },
+              {
+                "date": "2026-12-05",
+                "contributionCount": 0,
+                "color": "#ebedf0"
               }
             ]
           }
@@ -4142,6 +4147,11 @@
                 "date": "2026-12-04",
                 "contributionCount": 0,
                 "color": "#ebedf0"
+              },
+              {
+                "date": "2026-12-05",
+                "contributionCount": 0,
+                "color": "#ebedf0"
               }
             ]
           }
@@ -4177,7 +4187,7 @@
       "description": "高考试题 datasets 汇总",
       "url": "https://github.com/rainewhk/gaokao",
       "homepageUrl": null,
-      "stargazerCount": 35,
+      "stargazerCount": 36,
       "pushedAt": "2026-04-04T12:43:13Z",
       "createdAt": "2026-04-04T09:54:58Z",
       "isPrivate": false,
@@ -4476,13 +4486,40 @@
       "owner": "rainewhk"
     },
     {
+      "name": "free-models-list",
+      "description": null,
+      "url": "https://github.com/RainPPR/free-models-list",
+      "homepageUrl": null,
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "pushedAt": "2026-12-05T02:18:57Z",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": {
+        "edges": [
+          {
+            "size": 9595,
+            "node": {
+              "name": "Python",
+              "color": "#3572A5"
+            }
+          }
+        ],
+        "totalSize": 9595
+      },
+      "owner": "RainPPR"
+    },
+    {
       "name": "metrics",
       "description": "GitHub Repository Showcase",
       "url": "https://github.com/RainPPR/metrics",
       "homepageUrl": "http://rainppr.dpdns.org/metrics/",
       "stargazerCount": 0,
       "forkCount": 0,
-      "pushedAt": "2026-12-03T22:43:21Z",
+      "pushedAt": "2026-12-04T11:57:30Z",
       "isPrivate": false,
       "primaryLanguage": {
         "name": "Python",
@@ -4527,33 +4564,6 @@
           }
         ],
         "totalSize": 117470
-      },
-      "owner": "RainPPR"
-    },
-    {
-      "name": "free-models-list",
-      "description": null,
-      "url": "https://github.com/RainPPR/free-models-list",
-      "homepageUrl": null,
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "pushedAt": "2026-12-03T20:54:17Z",
-      "isPrivate": false,
-      "primaryLanguage": {
-        "name": "Python",
-        "color": "#3572A5"
-      },
-      "languages": {
-        "edges": [
-          {
-            "size": 9595,
-            "node": {
-              "name": "Python",
-              "color": "#3572A5"
-            }
-          }
-        ],
-        "totalSize": 9595
       },
       "owner": "RainPPR"
     },
@@ -6531,7 +6541,7 @@
       "homepageUrl": "http://rainppr.dpdns.org/metrics/",
       "stargazerCount": 0,
       "forkCount": 0,
-      "pushedAt": "2026-12-03T22:43:21Z",
+      "pushedAt": "2026-12-04T11:57:30Z",
       "isPrivate": false,
       "primaryLanguage": {
         "name": "Python",
@@ -7370,13 +7380,13 @@
     }
   ],
   "totalStats": {
-    "stars": 52,
+    "stars": 53,
     "commits": 5648,
     "prs": 139,
     "issues": 3,
     "repoCount": 70
   },
-  "updatedAt": "2026-12-04T11:57:11.615Z",
+  "updatedAt": "2026-12-05T05:03:25.863Z",
   "achievements": [
     {
       "id": "commit-machine",
@@ -7427,8 +7437,8 @@
       "avatarUrl": "https://avatars.githubusercontent.com/u/41764766?v=4",
       "commits": 1495,
       "repos": [
-        "metrics",
         "free-models-list",
+        "metrics",
         "ai-math-chat-studio",
         "Research-on-Artificial-Intelligence-and-Traditional-Chinese-Culture",
         "mock_openai_server",
@@ -7451,7 +7461,7 @@
     {
       "login": "github-actions[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "commits": 435,
+      "commits": 437,
       "repos": [
         "free-models-list",
         "v2rayse",
