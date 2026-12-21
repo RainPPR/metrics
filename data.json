@@ -7,7 +7,7 @@
       "bio": "Kyoko aka RainPPR | 2027 Gaokao\r\n\r\n文化课笔记：https://raineblog.dpdns.org/whk/",
       "followers": 29,
       "calendar": {
-        "totalContributions": 5730,
+        "totalContributions": 5718,
         "weeks": [
           {
             "contributionDays": [
@@ -2041,6 +2041,11 @@
             "contributionDays": [
               {
                 "date": "2026-12-20",
+                "contributionCount": 5,
+                "color": "#9be9a8"
+              },
+              {
+                "date": "2026-12-21",
                 "contributionCount": 0,
                 "color": "#ebedf0"
               }
@@ -2056,7 +2061,7 @@
       "bio": "",
       "followers": 3,
       "calendar": {
-        "totalContributions": 131,
+        "totalContributions": 126,
         "weeks": [
           {
             "contributionDays": [
@@ -4092,6 +4097,11 @@
                 "date": "2026-12-20",
                 "contributionCount": 0,
                 "color": "#ebedf0"
+              },
+              {
+                "date": "2026-12-21",
+                "contributionCount": 0,
+                "color": "#ebedf0"
               }
             ]
           }
@@ -4182,7 +4192,7 @@
       "url": "https://github.com/raineblog/whk",
       "homepageUrl": "https://raineblog.dpdns.org/whk/",
       "stargazerCount": 5,
-      "pushedAt": "2026-12-20T02:38:51Z",
+      "pushedAt": "2026-12-21T02:55:02Z",
       "createdAt": "2024-08-23T03:16:09Z",
       "isPrivate": false,
       "primaryLanguage": {
@@ -4266,7 +4276,7 @@
       "homepageUrl": null,
       "stargazerCount": 1,
       "forkCount": 0,
-      "pushedAt": "2026-12-13T10:43:58Z",
+      "pushedAt": "2026-12-20T13:29:44Z",
       "isPrivate": false,
       "primaryLanguage": {
         "name": "TypeScript",
@@ -4275,7 +4285,7 @@
       "languages": {
         "edges": [
           {
-            "size": 415883,
+            "size": 415049,
             "node": {
               "name": "TypeScript",
               "color": "#3178c6"
@@ -4303,7 +4313,7 @@
             }
           }
         ],
-        "totalSize": 417495
+        "totalSize": 416661
       },
       "owner": "RainPPR"
     },
@@ -4426,40 +4436,13 @@
       "owner": "rainewhk"
     },
     {
-      "name": "free-models-list",
-      "description": null,
-      "url": "https://github.com/RainPPR/free-models-list",
-      "homepageUrl": null,
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "pushedAt": "2026-12-19T10:30:09Z",
-      "isPrivate": false,
-      "primaryLanguage": {
-        "name": "Python",
-        "color": "#3572A5"
-      },
-      "languages": {
-        "edges": [
-          {
-            "size": 9595,
-            "node": {
-              "name": "Python",
-              "color": "#3572A5"
-            }
-          }
-        ],
-        "totalSize": 9595
-      },
-      "owner": "RainPPR"
-    },
-    {
       "name": "metrics",
       "description": "GitHub Repository Showcase",
       "url": "https://github.com/RainPPR/metrics",
       "homepageUrl": "http://rainppr.dpdns.org/metrics/",
       "stargazerCount": 0,
       "forkCount": 0,
-      "pushedAt": "2026-12-19T02:59:20Z",
+      "pushedAt": "2026-12-20T02:44:57Z",
       "isPrivate": false,
       "primaryLanguage": {
         "name": "Python",
@@ -4504,6 +4487,33 @@
           }
         ],
         "totalSize": 117470
+      },
+      "owner": "RainPPR"
+    },
+    {
+      "name": "free-models-list",
+      "description": null,
+      "url": "https://github.com/RainPPR/free-models-list",
+      "homepageUrl": null,
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "pushedAt": "2026-12-19T10:30:09Z",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": {
+        "edges": [
+          {
+            "size": 9595,
+            "node": {
+              "name": "Python",
+              "color": "#3572A5"
+            }
+          }
+        ],
+        "totalSize": 9595
       },
       "owner": "RainPPR"
     },
@@ -5623,7 +5633,7 @@
       "url": "https://github.com/RainPPR/oi-archive",
       "homepageUrl": "",
       "stargazerCount": 0,
-      "forkCount": 0,
+      "forkCount": 1,
       "pushedAt": "2025-07-21T12:51:32Z",
       "isPrivate": false,
       "primaryLanguage": {
@@ -6481,7 +6491,7 @@
       "homepageUrl": "http://rainppr.dpdns.org/metrics/",
       "stargazerCount": 0,
       "forkCount": 0,
-      "pushedAt": "2026-12-19T02:59:20Z",
+      "pushedAt": "2026-12-20T02:44:57Z",
       "isPrivate": false,
       "primaryLanguage": {
         "name": "Python",
@@ -6909,7 +6919,7 @@
       "url": "https://github.com/raineblog/whk",
       "homepageUrl": "https://raineblog.dpdns.org/whk/",
       "stargazerCount": 5,
-      "pushedAt": "2026-12-20T02:38:51Z",
+      "pushedAt": "2026-12-21T02:55:02Z",
       "createdAt": "2024-08-23T03:16:09Z",
       "isPrivate": false,
       "primaryLanguage": {
@@ -7230,7 +7240,7 @@
     },
     {
       "name": "TypeScript",
-      "size": 1254467,
+      "size": 1253633,
       "color": "#3178c6"
     },
     {
@@ -7321,17 +7331,17 @@
   ],
   "totalStats": {
     "stars": 54,
-    "commits": 5650,
+    "commits": 5635,
     "prs": 139,
     "issues": 3,
     "repoCount": 70
   },
-  "updatedAt": "2026-12-20T02:44:42.872Z",
+  "updatedAt": "2026-12-21T02:59:33.675Z",
   "achievements": [
     {
       "id": "commit-machine",
       "title": "Production Cycle",
-      "description": "Logged 5650 technical commits. Demonstrates consistent development and maintenance cycles.",
+      "description": "Logged 5635 technical commits. Demonstrates consistent development and maintenance cycles.",
       "icon": "Cpu",
       "level": "Gold"
     },
@@ -7375,11 +7385,11 @@
     {
       "login": "RainPPR",
       "avatarUrl": "https://avatars.githubusercontent.com/u/41764766?v=4",
-      "commits": 1508,
+      "commits": 1513,
       "repos": [
-        "free-models-list",
-        "metrics",
         "ai-math-chat-studio",
+        "metrics",
+        "free-models-list",
         "Research-on-Artificial-Intelligence-and-Traditional-Chinese-Culture",
         "mock_openai_server",
         "v2rayse",
