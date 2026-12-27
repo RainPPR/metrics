@@ -7,47 +7,8 @@
       "bio": "Kyoko aka RainPPR | 2027 Gaokao\r\n\r\n文化课笔记：https://raineblog.dpdns.org/whk/",
       "followers": 29,
       "calendar": {
-        "totalContributions": 5735,
+        "totalContributions": 5737,
         "weeks": [
-          {
-            "contributionDays": [
-              {
-                "date": "2025-12-21",
-                "contributionCount": 7,
-                "color": "#9be9a8"
-              },
-              {
-                "date": "2025-12-22",
-                "contributionCount": 0,
-                "color": "#ebedf0"
-              },
-              {
-                "date": "2025-12-23",
-                "contributionCount": 0,
-                "color": "#ebedf0"
-              },
-              {
-                "date": "2025-12-24",
-                "contributionCount": 8,
-                "color": "#9be9a8"
-              },
-              {
-                "date": "2025-12-25",
-                "contributionCount": 0,
-                "color": "#ebedf0"
-              },
-              {
-                "date": "2025-12-26",
-                "contributionCount": 1,
-                "color": "#9be9a8"
-              },
-              {
-                "date": "2025-12-27",
-                "contributionCount": 6,
-                "color": "#9be9a8"
-              }
-            ]
-          },
           {
             "contributionDays": [
               {
@@ -2071,6 +2032,15 @@
               },
               {
                 "date": "2026-12-26",
+                "contributionCount": 2,
+                "color": "#9be9a8"
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2026-12-27",
                 "contributionCount": 0,
                 "color": "#ebedf0"
               }
@@ -2088,45 +2058,6 @@
       "calendar": {
         "totalContributions": 126,
         "weeks": [
-          {
-            "contributionDays": [
-              {
-                "date": "2025-12-21",
-                "contributionCount": 2,
-                "color": "#40c463"
-              },
-              {
-                "date": "2025-12-22",
-                "contributionCount": 0,
-                "color": "#ebedf0"
-              },
-              {
-                "date": "2025-12-23",
-                "contributionCount": 0,
-                "color": "#ebedf0"
-              },
-              {
-                "date": "2025-12-24",
-                "contributionCount": 0,
-                "color": "#ebedf0"
-              },
-              {
-                "date": "2025-12-25",
-                "contributionCount": 0,
-                "color": "#ebedf0"
-              },
-              {
-                "date": "2025-12-26",
-                "contributionCount": 0,
-                "color": "#ebedf0"
-              },
-              {
-                "date": "2025-12-27",
-                "contributionCount": 0,
-                "color": "#ebedf0"
-              }
-            ]
-          },
           {
             "contributionDays": [
               {
@@ -4154,6 +4085,15 @@
                 "color": "#ebedf0"
               }
             ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2026-12-27",
+                "contributionCount": 0,
+                "color": "#ebedf0"
+              }
+            ]
           }
         ]
       }
@@ -4242,7 +4182,7 @@
       "url": "https://github.com/raineblog/whk",
       "homepageUrl": "https://raineblog.dpdns.org/whk/",
       "stargazerCount": 5,
-      "pushedAt": "2026-12-26T03:38:43Z",
+      "pushedAt": "2026-12-27T03:08:06Z",
       "createdAt": "2024-08-23T03:16:09Z",
       "isPrivate": false,
       "primaryLanguage": {
@@ -4492,7 +4432,7 @@
       "homepageUrl": "http://rainppr.dpdns.org/metrics/",
       "stargazerCount": 0,
       "forkCount": 0,
-      "pushedAt": "2026-12-25T03:46:27Z",
+      "pushedAt": "2026-12-26T03:44:16Z",
       "isPrivate": false,
       "primaryLanguage": {
         "name": "Python",
@@ -6541,7 +6481,7 @@
       "homepageUrl": "http://rainppr.dpdns.org/metrics/",
       "stargazerCount": 0,
       "forkCount": 0,
-      "pushedAt": "2026-12-25T03:46:27Z",
+      "pushedAt": "2026-12-26T03:44:16Z",
       "isPrivate": false,
       "primaryLanguage": {
         "name": "Python",
@@ -6969,7 +6909,7 @@
       "url": "https://github.com/raineblog/whk",
       "homepageUrl": "https://raineblog.dpdns.org/whk/",
       "stargazerCount": 5,
-      "pushedAt": "2026-12-26T03:38:43Z",
+      "pushedAt": "2026-12-27T03:08:06Z",
       "createdAt": "2024-08-23T03:16:09Z",
       "isPrivate": false,
       "primaryLanguage": {
@@ -7381,17 +7321,17 @@
   ],
   "totalStats": {
     "stars": 55,
-    "commits": 5652,
+    "commits": 5654,
     "prs": 139,
     "issues": 3,
     "repoCount": 70
   },
-  "updatedAt": "2026-12-26T03:44:02.208Z",
+  "updatedAt": "2026-12-27T03:17:15.404Z",
   "achievements": [
     {
       "id": "commit-machine",
       "title": "Production Cycle",
-      "description": "Logged 5652 technical commits. Demonstrates consistent development and maintenance cycles.",
+      "description": "Logged 5654 technical commits. Demonstrates consistent development and maintenance cycles.",
       "icon": "Cpu",
       "level": "Gold"
     },
@@ -7435,7 +7375,7 @@
     {
       "login": "RainPPR",
       "avatarUrl": "https://avatars.githubusercontent.com/u/41764766?v=4",
-      "commits": 1530,
+      "commits": 1532,
       "repos": [
         "metrics",
         "free-models-list",
