@@ -7,7 +7,7 @@
       "bio": "Kyoko aka RainPPR | 2027 Gaokao\r\n\r\n文化课笔记：https://raineblog.dpdns.org/whk/",
       "followers": 29,
       "calendar": {
-        "totalContributions": 5737,
+        "totalContributions": 5717,
         "weeks": [
           {
             "contributionDays": [
@@ -2041,6 +2041,11 @@
             "contributionDays": [
               {
                 "date": "2026-12-27",
+                "contributionCount": 2,
+                "color": "#9be9a8"
+              },
+              {
+                "date": "2026-12-28",
                 "contributionCount": 0,
                 "color": "#ebedf0"
               }
@@ -2056,7 +2061,7 @@
       "bio": "",
       "followers": 3,
       "calendar": {
-        "totalContributions": 126,
+        "totalContributions": 124,
         "weeks": [
           {
             "contributionDays": [
@@ -4092,6 +4097,11 @@
                 "date": "2026-12-27",
                 "contributionCount": 0,
                 "color": "#ebedf0"
+              },
+              {
+                "date": "2026-12-28",
+                "contributionCount": 0,
+                "color": "#ebedf0"
               }
             ]
           }
@@ -4127,7 +4137,7 @@
       "description": "高考试题 datasets 汇总",
       "url": "https://github.com/rainewhk/gaokao",
       "homepageUrl": null,
-      "stargazerCount": 38,
+      "stargazerCount": 39,
       "pushedAt": "2026-04-04T12:43:13Z",
       "createdAt": "2026-04-04T09:54:58Z",
       "isPrivate": false,
@@ -4181,8 +4191,8 @@
       "description": "RainPPR 的文化课博客",
       "url": "https://github.com/raineblog/whk",
       "homepageUrl": "https://raineblog.dpdns.org/whk/",
-      "stargazerCount": 5,
-      "pushedAt": "2026-12-27T03:08:06Z",
+      "stargazerCount": 6,
+      "pushedAt": "2026-12-28T03:41:33Z",
       "createdAt": "2024-08-23T03:16:09Z",
       "isPrivate": false,
       "primaryLanguage": {
@@ -4432,7 +4442,7 @@
       "homepageUrl": "http://rainppr.dpdns.org/metrics/",
       "stargazerCount": 0,
       "forkCount": 0,
-      "pushedAt": "2026-12-26T03:44:16Z",
+      "pushedAt": "2026-12-27T03:17:32Z",
       "isPrivate": false,
       "primaryLanguage": {
         "name": "Python",
@@ -6481,7 +6491,7 @@
       "homepageUrl": "http://rainppr.dpdns.org/metrics/",
       "stargazerCount": 0,
       "forkCount": 0,
-      "pushedAt": "2026-12-26T03:44:16Z",
+      "pushedAt": "2026-12-27T03:17:32Z",
       "isPrivate": false,
       "primaryLanguage": {
         "name": "Python",
@@ -6908,8 +6918,8 @@
       "description": "RainPPR 的文化课博客",
       "url": "https://github.com/raineblog/whk",
       "homepageUrl": "https://raineblog.dpdns.org/whk/",
-      "stargazerCount": 5,
-      "pushedAt": "2026-12-27T03:08:06Z",
+      "stargazerCount": 6,
+      "pushedAt": "2026-12-28T03:41:33Z",
       "createdAt": "2024-08-23T03:16:09Z",
       "isPrivate": false,
       "primaryLanguage": {
@@ -7320,18 +7330,18 @@
     }
   ],
   "totalStats": {
-    "stars": 55,
-    "commits": 5654,
-    "prs": 139,
+    "stars": 57,
+    "commits": 5634,
+    "prs": 138,
     "issues": 3,
     "repoCount": 70
   },
-  "updatedAt": "2026-12-27T03:17:15.404Z",
+  "updatedAt": "2026-12-28T03:48:10.681Z",
   "achievements": [
     {
       "id": "commit-machine",
       "title": "Production Cycle",
-      "description": "Logged 5654 technical commits. Demonstrates consistent development and maintenance cycles.",
+      "description": "Logged 5634 technical commits. Demonstrates consistent development and maintenance cycles.",
       "icon": "Cpu",
       "level": "Gold"
     },
@@ -7375,7 +7385,7 @@
     {
       "login": "RainPPR",
       "avatarUrl": "https://avatars.githubusercontent.com/u/41764766?v=4",
-      "commits": 1532,
+      "commits": 1534,
       "repos": [
         "metrics",
         "free-models-list",
