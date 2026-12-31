@@ -5,7 +5,7 @@
       "name": "RainPPR",
       "avatarUrl": "https://avatars.githubusercontent.com/u/41764766?u=0db925e798f691a500d8b355f70e5a7dedcf0aaa&v=4",
       "bio": "Kyoko aka RainPPR | 2027 Gaokao\r\n\r\n文化课笔记：https://raineblog.dpdns.org/whk/",
-      "followers": 29,
+      "followers": 30,
       "calendar": {
         "totalContributions": 5724,
         "weeks": [
@@ -2058,6 +2058,11 @@
                 "date": "2026-12-30",
                 "contributionCount": 3,
                 "color": "#9be9a8"
+              },
+              {
+                "date": "2026-12-31",
+                "contributionCount": 0,
+                "color": "#ebedf0"
               }
             ]
           }
@@ -4122,6 +4127,11 @@
                 "date": "2026-12-30",
                 "contributionCount": 0,
                 "color": "#ebedf0"
+              },
+              {
+                "date": "2026-12-31",
+                "contributionCount": 0,
+                "color": "#ebedf0"
               }
             ]
           }
@@ -4157,7 +4167,7 @@
       "description": "高考试题 datasets 汇总",
       "url": "https://github.com/rainewhk/gaokao",
       "homepageUrl": null,
-      "stargazerCount": 39,
+      "stargazerCount": 40,
       "pushedAt": "2026-04-04T12:43:13Z",
       "createdAt": "2026-04-04T09:54:58Z",
       "isPrivate": false,
@@ -4456,13 +4466,40 @@
       "owner": "rainewhk"
     },
     {
+      "name": "free-models-list",
+      "description": null,
+      "url": "https://github.com/RainPPR/free-models-list",
+      "homepageUrl": null,
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "pushedAt": "2026-12-31T02:15:09Z",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": {
+        "edges": [
+          {
+            "size": 9595,
+            "node": {
+              "name": "Python",
+              "color": "#3572A5"
+            }
+          }
+        ],
+        "totalSize": 9595
+      },
+      "owner": "RainPPR"
+    },
+    {
       "name": "metrics",
       "description": "GitHub Repository Showcase",
       "url": "https://github.com/RainPPR/metrics",
       "homepageUrl": "http://rainppr.dpdns.org/metrics/",
       "stargazerCount": 0,
       "forkCount": 0,
-      "pushedAt": "2026-12-29T05:12:47Z",
+      "pushedAt": "2026-12-30T04:01:34Z",
       "isPrivate": false,
       "primaryLanguage": {
         "name": "Python",
@@ -4507,33 +4544,6 @@
           }
         ],
         "totalSize": 117470
-      },
-      "owner": "RainPPR"
-    },
-    {
-      "name": "free-models-list",
-      "description": null,
-      "url": "https://github.com/RainPPR/free-models-list",
-      "homepageUrl": null,
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "pushedAt": "2026-12-28T18:41:34Z",
-      "isPrivate": false,
-      "primaryLanguage": {
-        "name": "Python",
-        "color": "#3572A5"
-      },
-      "languages": {
-        "edges": [
-          {
-            "size": 9595,
-            "node": {
-              "name": "Python",
-              "color": "#3572A5"
-            }
-          }
-        ],
-        "totalSize": 9595
       },
       "owner": "RainPPR"
     },
@@ -6305,7 +6315,7 @@
       "url": "https://github.com/rainewhk/Chemistry-Note-RAG",
       "homepageUrl": "https://github.com/AnyayayPlus/Chemistry-Note",
       "stargazerCount": 0,
-      "pushedAt": "2026-12-21T08:34:30Z",
+      "pushedAt": "2026-12-30T09:05:40Z",
       "createdAt": "2026-06-02T12:36:01Z",
       "isPrivate": false,
       "primaryLanguage": {
@@ -6511,7 +6521,7 @@
       "homepageUrl": "http://rainppr.dpdns.org/metrics/",
       "stargazerCount": 0,
       "forkCount": 0,
-      "pushedAt": "2026-12-29T05:12:47Z",
+      "pushedAt": "2026-12-30T04:01:34Z",
       "isPrivate": false,
       "primaryLanguage": {
         "name": "Python",
@@ -7144,7 +7154,7 @@
       "url": "https://github.com/rainewhk/Chemistry-Note-RAG",
       "homepageUrl": "https://github.com/AnyayayPlus/Chemistry-Note",
       "stargazerCount": 0,
-      "pushedAt": "2026-12-21T08:34:30Z",
+      "pushedAt": "2026-12-30T09:05:40Z",
       "createdAt": "2026-06-02T12:36:01Z",
       "isPrivate": false,
       "primaryLanguage": {
@@ -7350,13 +7360,13 @@
     }
   ],
   "totalStats": {
-    "stars": 57,
+    "stars": 58,
     "commits": 5641,
     "prs": 138,
     "issues": 3,
     "repoCount": 70
   },
-  "updatedAt": "2026-12-30T04:01:16.991Z",
+  "updatedAt": "2026-12-31T04:12:47.772Z",
   "achievements": [
     {
       "id": "commit-machine",
@@ -7389,7 +7399,7 @@
     {
       "id": "impact-center",
       "title": "Recognition Breadth",
-      "description": "Directly followed by 32 developers. Reflects consistent social-technical engagement.",
+      "description": "Directly followed by 33 developers. Reflects consistent social-technical engagement.",
       "icon": "Users",
       "level": "Bronze"
     },
@@ -7407,8 +7417,8 @@
       "avatarUrl": "https://avatars.githubusercontent.com/u/41764766?v=4",
       "commits": 1541,
       "repos": [
-        "metrics",
         "free-models-list",
+        "metrics",
         "ai-math-chat-studio",
         "Research-on-Artificial-Intelligence-and-Traditional-Chinese-Culture",
         "mock_openai_server",
@@ -7431,7 +7441,7 @@
     {
       "login": "github-actions[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "commits": 466,
+      "commits": 469,
       "repos": [
         "free-models-list",
         "v2rayse",
